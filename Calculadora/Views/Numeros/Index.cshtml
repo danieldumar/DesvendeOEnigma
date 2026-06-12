@@ -1,0 +1,57 @@
+﻿
+@model Calculadora.Models.Numero
+
+<div class="text-center">
+    <h1 class="display-4">Bem vindo a Calculadora</h1>
+    <p>O número atualmente é @Model.Numero1</p>
+</div>
+
+<div style="display:flex; gap: 10px;" class="mb-5">
+
+    <div style="flex: 1;">
+        
+        <form method="post" asp-action="Create" style="text-align: center">
+            <label class="form-label">Somar</label>
+            <input type="text" name="Numero1" class="form-control mb-3" />
+            
+            <button type="submit" class="btn btn-success">
+                Somar
+            </button>
+        </form>
+    </div>
+
+    <div style="flex: 1;">
+        
+        <form method="post" asp-action="Subtrair" style="text-align: center">
+            <label class="form-label">Subtrair</label>
+            <input type="text" name="Numero1" class="form-control mb-3" />
+            
+            <button type="submit" class="btn btn-success">
+                Subtrair
+            </button>
+        </form>
+    </div>
+
+    <div style="flex: 1;">
+        <form method="post" asp-action="Enigma" style="text-align:center">
+            <label class="form-label">Enigma</label>
+            <input type="text" name="Numero1" class="form-control mb-3" />
+
+            <button type="submit" class="btn btn-danger">
+                Calcular
+            </button>
+        </form>
+    </div>
+
+</div>
+
+<div style="display:flex">
+    <div style="flex:1;">
+        <form method="post" asp-action="Zerar" style="text-align:center">
+            
+            <button type="submit" class="btn btn-primary">
+                Zerar
+            </button>
+        </form>
+    </div>
+</div>
